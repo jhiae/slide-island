@@ -1,0 +1,13 @@
+bin/
+obj/
+dist/
+tests/test-run/
+tests/demo-run/
+tests/portable-run/
+tests/hosts/
+tests/wps-mimic/
+.build-cache/
+.dotnet-home/
+.nuget-packages/
+*.user
+*.suo
