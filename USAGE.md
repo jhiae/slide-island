@@ -15,7 +15,7 @@ SlideIsland（放映岛）是一款面向 **PowerPoint / WPS 放映**的 Windows
 
 ## 2. 下载与启动
 
-1. 打开本仓库的 Releases 页面，下载最新版本的 `SlideIsland-portable-win-x64.zip`。
+1. 打开本仓库的 [Releases](https://github.com/jhiae/slide-island/releases/latest) 页面，下载最新版本的 `SlideIsland-portable-win-x64.zip`。
 2. 将压缩包**完整解压**到一个可写入的目录。不要在压缩包预览窗口中直接运行。
 3. 双击解压目录最外层的 `SlideIsland.exe`。
 4. 程序会打开“放映设置”，并在系统托盘放置图标。以后关闭设置窗口时程序不会退出，而是收起到托盘。
@@ -181,7 +181,7 @@ SlideIsland 只在本机保存 `settings.json`、`custom-alert.wav`（如果有�
 
 ### 反馈跨屏或 WPS 兼容问题
 
-欢迎在仓库 Issues 中提供以下信息：Windows 版本、PowerPoint/WPS 版本、显示器分辨率与缩放比例、是否扩展屏，以及对应时间的 `logs\app.log` 片段。日志不包含演示文稿标题或内容。
+欢迎在仓库 [Issues](https://github.com/jhiae/slide-island/issues) 中提供以下信息：Windows 版本、PowerPoint/WPS 版本、显示器分辨率与缩放比例、是否扩展屏，以及对应时间的 `logs\app.log` 片段。日志不包含演示文稿标题或内容。
 
 ## 9. 更新与卸载
 

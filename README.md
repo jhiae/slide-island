@@ -12,7 +12,7 @@
 
 完整步骤、录音方法和常见问题请见 **[USAGE.md](USAGE.md)**。快速开始：
 
-1. 在 [Releases](../../releases/latest) 下载最新的 `SlideIsland-portable-win-x64.zip`。
+1. 在 [Releases](https://github.com/jhiae/slide-island/releases/latest) 下载最新的 `SlideIsland-portable-win-x64.zip`。
 2. 解压到任意可写目录，双击其中的 **`SlideIsland.exe`**。不需要另装 .NET 或 Office 插件。
 3. 首次启动会打开“放映设置”。先调整时长和提醒，再点击“保存并应用”或“开始试运行”。
 4. 关闭设置窗口后程序仍驻留在系统托盘。打开 PowerPoint 或 WPS 演示并按正常方式开始放映，悬浮岛会自动出现在放映屏顶部居中。
